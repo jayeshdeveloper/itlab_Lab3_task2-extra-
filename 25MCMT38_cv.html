@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>YOURROLLNO_cv</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+
+<style>
+    html {
+  scroll-behavior: smooth;
+}
+
+/* Parallax background on BODY */
+body {
+  margin: 0;
+  background-image: url("photo.jpeg");
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* Left navigation (1/4 width) */
+.left-panel {
+  width: 25%;
+  position: fixed;
+  height: 100%;
+  overflow: auto;
+  background: rgba(0, 0, 0, 0.9);
+  color: white;
+  z-index: 2;
+}
+
+/* Right content */
+.right-panel {
+  margin-left: 25%;
+  padding: 40px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Glass section */
+.section {
+  padding: 80px 40px;
+  margin: 60px 20px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Cream Theme */
+.cream-theme .section {
+  background: rgba(245, 245, 220, 0.85);
+  color: #003366;
+}
+
+.cream-theme .left-panel {
+  background: rgba(0, 51, 102, 0.95);
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .left-panel {
+    width: 100%;
+    position: relative;
+    height: auto;
+  }
+  .right-panel {
+    margin-left: 0;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- LEFT PANEL -->
+<div class="left-panel w3-center w3-padding-32">
+  <h2>Jayesh Jaiswal</h2>
+  <a href="#about" class="w3-button w3-block w3-hover-blue">About</a>
+  <a href="#education" class="w3-button w3-block w3-hover-blue">Education</a>
+  <a href="#projects" class="w3-button w3-block w3-hover-blue">Projects</a>
+  <a href="#skills" class="w3-button w3-block w3-hover-blue">Skills</a>
+  <a href="#hobbies" class="w3-button w3-block w3-hover-blue">Hobbies</a>
+  
+  <hr>
+
+  <!-- Theme Switch -->
+  <button onclick="creamMode()" class="w3-button w3-blue w3-margin">Blue/Cream</button>
+  <button onclick="normalMode()" class="w3-button w3-light-grey w3-margin">Normal</button>
+</div>
+
+<!-- RIGHT PANEL -->
+<div class="right-panel">
+
+  <div id="about" class="section">
+    <h2>About Me</h2>
+    <p>I am a Computer Science student passionate about Networking and Java development.</p>
+  </div>
+
+  <div id="education" class="section">
+    <h2>Education</h2>
+    <p>B.Tech in Computer Science</p>
+  </div>
+
+  <div id="projects" class="section">
+    <h2>Projects</h2>
+    <p>Flow Cache Implementation using P4</p>
+    <p>Wireshark TCP/IP Analysis</p>
+  </div>
+
+  <div id="skills" class="section">
+    <h2>Skills</h2>
+    <p>Java, Linux, Networking, HTML/CSS/JS</p>
+  </div>
+
+  <div id="hobbies" class="section">
+    <h2>Hobbies</h2>
+    <p>Coding, Reading Tech Blogs, Problem Solving</p>
+  </div>
+
+</div>
+
+<script>
+
+/* Change to Blue/Cream Theme */
+function creamMode() {
+  document.body.classList.add("cream-theme");
+}
+
+/* Back to Normal */
+function normalMode() {
+  document.body.classList.remove("cream-theme");
+}
+
+</script>
+
+</body>
+</html>
